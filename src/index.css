@@ -1,0 +1,73 @@
+@import '@fontsource-variable/manrope';
+@import '@fontsource-variable/inter';
+@import 'tailwindcss';
+
+:root {
+  font-family: 'Inter Variable', Inter, sans-serif;
+  color: #1b1b19;
+  background: #f3f1ea;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-paper: #f3f1ea;
+  --color-ink: #1b1b19;
+  --color-body: #686862;
+  --color-rule: #d8d5ca;
+  --color-accent: #5d6cdb;
+  --color-accent-soft: #dde2ff;
+  --color-surface: #eae7de;
+  --font-display: 'Manrope Variable', Manrope, sans-serif;
+  --font-body: 'Inter Variable', Inter, sans-serif;
+  --content-width: 1120px;
+  --reading-width: 720px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 82px;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+button,
+a {
+  color: inherit;
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  border: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  color: var(--color-ink);
+  background: #dcefe8;
+}
+
+:focus-visible {
+  outline: 2px solid #536e65;
+  outline-offset: 4px;
+}
